@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live SOS Tracking</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Live SOS Tracking</h1>
+    <p id="who">Loading...</p>
+  </header>
+  <main>
+    <section class="card">
+      <span id="badge" class="badge active">ACTIVE</span>
+      <div class="track-info">
+        <div><small>Last update</small><span id="updated">-</span></div>
+        <div><small>Accuracy</small><span id="acc">-</span></div>
+        <div><small>Latitude</small><span id="lat">-</span></div>
+        <div><small>Longitude</small><span id="lng">-</span></div>
+      </div>
+      <div id="map" class="map tall"></div>
+      <p id="msg" class="muted"></p>
+      <div class="call-row" style="margin-top:10px">
+        <a id="gmaps" class="call-btn" href="#" target="_blank" rel="noopener">Open in Google Maps<span>Get directions</span></a>
+        <a class="call-btn" href="tel:112">Call 112<span>Emergency</span></a>
+      </div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="track.js"></script>
+</body>
+</html>
